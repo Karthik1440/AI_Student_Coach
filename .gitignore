@@ -10,3 +10,4 @@ __pycache__/
 # Optional: data folders you don’t want in Git
 data/
 .env
+.env
