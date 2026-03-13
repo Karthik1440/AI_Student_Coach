@@ -1,0 +1,12 @@
+# Environment variables
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Streamlit cache
+.streamlit/
+
+# Optional: data folders you don’t want in Git
+data/
+.env

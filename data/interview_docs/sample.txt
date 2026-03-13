@@ -1,0 +1,5 @@
+Python interview questions:
+
+1. What is a decorator in Python?
+2. Explain the difference between list and tuple.
+3. What is a Python generator?
